@@ -11,5 +11,7 @@ on:
 jobs:
   test:
     uses: AdGuardSoftwareLimited/ext-shared-actions/.github/workflows/test-and-build.yml@master
+    permissions:
+      contents: read
     with:
       package_file: ecsstree.tgz
