@@ -192,6 +192,7 @@ The artifact `ecsstree.tgz` will be in the `artifacts/` directory.
 ├── Dockerfile                   # Multi-stage CI build pipeline
 ├── .github/
 │   └── workflows/
+│       ├── cleanup-merged-branch.yml # Delete merged PR head branches (keep-list)
 │       ├── ci.yml               # CI build and test on PRs
 │       ├── mirror.yml           # Mirror to public repo on push to master
 │       ├── prepare-release.yml  # Release PR creation
