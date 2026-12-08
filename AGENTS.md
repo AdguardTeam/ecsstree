@@ -40,7 +40,7 @@ repository `AdguardTeam/ecsstree`.
 | --- | --- |
 | **Language / Version** | JavaScript (ES module, `"type": "module"`) |
 | **Runtime** | Node.js >= 22.23.5; browser consumers |
-| **Package Manager** | pnpm 10.x |
+| **Package Manager** | pnpm 12.26.0 |
 | **Build** | Rollup 4 (via SWC) → CJS + ESM + type declarations |
 | **Test** | vitest 3.x |
 | **Linter** | ESLint 8 (airbnb-base + import, jsdoc, n plugins) |

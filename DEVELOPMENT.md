@@ -29,7 +29,7 @@
 | Tool | Minimum Version | How to Check |
 | --- | --- | --- |
 | **Node.js** | 22.23.5+ (latest LTS recommended) | `node --version` |
-| **pnpm** | 10.x | `pnpm --version` |
+| **pnpm** | 12.26.0 | `pnpm --version` |
 <!-- markdownlint-enable MD013 -->
 
 This project uses **pnpm** as its package manager. If you need to

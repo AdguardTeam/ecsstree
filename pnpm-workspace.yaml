@@ -1,0 +1,7 @@
+# pnpm 12 workspace configuration.
+# Only packages that ship lifecycle (build) scripts are listed here. With
+# strictDepBuilds enabled by default, an unlisted package with a build script
+# would fail the install with ERR_PNPM_IGNORED_BUILDS.
+allowBuilds:
+  '@swc/core': true
+  esbuild: true

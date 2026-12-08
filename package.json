@@ -46,7 +46,8 @@
     "CHANGELOG.md"
   ],
   "engines": {
-    "node": ">=22.23.5"
+    "node": ">=22.23.5",
+    "pnpm": ">=12.26.0 <13"
   },
   "dependencies": {
     "@adguard/css-tokenizer": "^1.2.0",
@@ -84,8 +85,5 @@
     "test": "vitest",
     "build": "rimraf dist && rollup --config rollup.config.js",
     "test:smoke": "(cd test/smoke/esm && pnpm test) && (cd test/smoke/cjs && pnpm test) && (cd test/smoke/typescript && pnpm test)"
-  },
-  "pnpm": {
-    "neverBuiltDependencies": []
   }
 }
